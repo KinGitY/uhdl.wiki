@@ -3,7 +3,7 @@
 - [规则检查](#规则检查)
 - [约束](#约束)
 - [Perf Model](#Perf_Model)
-- [Remaining idea](#Remaining idea)
+[Remaining idea](#Remaining idea)
 
 ## 文档
 
