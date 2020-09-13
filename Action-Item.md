@@ -75,9 +75,9 @@
 ## 约束
 
 
-## Perf Model
+## Perf_Model
 ### uvm<->sc 初步demo的建立
-## Remaining idea
+## Remaining_idea
 * 插入verilog原语，主要用于例化网表格式的module
 例如，插入markbuffer便于在网表中做信号定位
 * 自动生成信号位宽，便于verilog阅读
